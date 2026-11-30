@@ -102,9 +102,9 @@
 
   - type: extra-data
     filename: LINKS.zip
-    url: https://downloadirpf.receita.fazenda.gov.br/irpf/2026/irpf/update/LINKS__20261103_20261104051534.zip
-    size: 4661
-    sha256: 4a1abe57cd97157b096e9af531c72d1a5db0bb7146e06737ba5a59ebf632d09e
+    url: https://downloadirpf.receita.fazenda.gov.br/irpf/2026/irpf/update/LINKS__20261124_20261130162629.zip
+    size: 4659
+    sha256: 83b22578b4fcec9c9b581aa66b9405b887d741f642db7160e86bfaf4f5889cb9
     x-checker-data:
       type: html
       url: https://downloadirpf.receita.fazenda.gov.br/irpf/2026/irpf/update/latest.xml
